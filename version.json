@@ -1,7 +1,7 @@
 {
-  "minBuildNumber": 1,
-  "latestBuildNumber": 1,
-  "latestVersion": "1.0.0",
+  "minBuildNumber": 2,
+  "latestBuildNumber": 2,
+  "latestVersion": "1.0.1",
   "downloadUrl": "https://t.me/did_i_app",
   "message": "A new version of Did-I is available with improvements and fixes."
 }
